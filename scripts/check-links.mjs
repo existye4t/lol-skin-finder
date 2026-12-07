@@ -46,9 +46,12 @@ export async function checkLinks({ sampleSize = 20, newOnly = false, download = 
   console.log(`[check-links] Manifest doğrulanıyor (${entries.length} toplam girdi)...`);
 
   // 1. GitHub Trees API dosya listesini çek
-  snapshot ??= await sourceSnapshot();
   if (!isSkinSourceManifest(manifest)) {
     throw new Error('Manifest download URL does not match its upstream commit');
+  }
+  snapshot ??= await sourceSnapshot(manifest.sourceRevision);
+  if (snapshot.revision !== manifest.sourceRevision) {
+    throw new Error('Requested source snapshot does not match the manifest revision');
   }
   const treeItems = await fetchSourceTree(snapshot.revision);
   const remoteBlobs = new Map(

@@ -9,7 +9,7 @@
     "check-links": "node scripts/check-links.mjs",
     "verify-collections": "node scripts/verify-collections.mjs",
     "sync-data": "node scripts/sync-data.mjs",
-    "test:sync": "node --test tests/catalog-sync.node.mjs",
+    "test:sync": "node --test tests/*.node.mjs",
     "generate-share-art": "node scripts/generate-share-art.mjs",
     "dev": "vite --host 127.0.0.1",
     "admin-server": "node scripts/admin-server.mjs",
