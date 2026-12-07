@@ -17,25 +17,38 @@ test('standalone link checks verify the manifest revision even when the source b
     sourceRevision: revision,
     sourceRepo: skinSourceRepo,
     baseUrl: skinSourceBaseUrl(revision),
-    entries: { 'skins:1': { c: 'skins', id: 1, path, blobSha, bytes: 100, enabled: true, status: 'enabled' } }
+    entries: {
+      'skins:1': { c: 'skins', id: 1, path, blobSha, bytes: 100, enabled: true, status: 'enabled' },
+      'skins:2': { c: 'skins', id: 2, path: 'skins/Ahri/New.fantome', blobSha, bytes: 100, enabled: true, status: 'enabled' }
+    }
   };
   await writeFile(join(directory, 'fantome-manifest.json'), JSON.stringify(manifest));
 
   const roots = ['skins', 'PBE', 'rainbow', 'classic'].map((path, index) => ({
     path, type: 'tree', sha: String(index + 1).repeat(40)
   }));
-  t.mock.method(globalThis, 'fetch', async url => {
+  const sampled = [];
+  t.mock.method(globalThis, 'fetch', async (url, options) => {
     const pathname = new URL(url).pathname;
+    if (options.method === 'HEAD') {
+      sampled.push(pathname);
+      return new Response(null, { status: 200 });
+    }
     if (pathname.endsWith('/git/trees/' + revision)) return Response.json({ truncated: false, tree: roots });
     const entry = roots.find(item => pathname.endsWith('/git/trees/' + item.sha));
     if (!entry) return new Response(null, { status: 400 });
     return Response.json({ truncated: false, tree: [
-      { path: 'Ahri/Test.fantome', type: 'blob', sha: blobSha, size: 100 }
+      { path: 'Ahri/Test.fantome', type: 'blob', sha: blobSha, size: 100 },
+      { path: 'Ahri/New.fantome', type: 'blob', sha: blobSha, size: 100 }
     ] });
   });
 
   const { checkLinks } = await import('../scripts/check-links.mjs');
-  assert.deepEqual(await checkLinks({ sampleSize: 0 }), { active: 1, sampled: 0 });
+  assert.deepEqual(await checkLinks({ sampleSize: 0 }), { active: 2, sampled: 0 });
   await assert.rejects(checkLinks({ snapshot: { revision: 'c'.repeat(40) }, sampleSize: 0 }),
     /does not match the manifest revision/);
+  await writeFile(join(directory, 'sync-report.json'), JSON.stringify({ addedSample: ['skins:2'] }));
+  t.mock.method(Math, 'random', () => 0.99);
+  await checkLinks({ newOnly: true, sampleSize: 1 });
+  assert.deepEqual(sampled, [new URL('skins/Ahri/New.fantome', manifest.baseUrl).pathname]);
 });

@@ -125,17 +125,14 @@ export async function checkLinks({ sampleSize = 20, newOnly = false, download = 
   }
 
   // 3. 20 rastgele (veya --new-only ile yeni eklenen) girdi için gerçek HEAD isteği
-  let candidates = activeEntries;
-  if (newOnly && existsSync(PATHS.syncReport)) {
+  let newCandidates = [];
+  if (newOnly && !download && existsSync(PATHS.syncReport)) {
     try {
       const report = JSON.parse(await readFile(PATHS.syncReport, 'utf8'));
       const newKeySet = new Set([...(report.addedSample || []), ...(report.changedSample || [])]);
-      const newCandidates = activeEntries.filter(([k]) => newKeySet.has(k));
+      newCandidates = activeEntries.filter(([k]) => newKeySet.has(k));
       if (newCandidates.length > 0) {
         console.log(`[check-links] --new-only aktif: ${newCandidates.length} yeni/değişen girdi önceliklendirildi.`);
-        candidates = newCandidates.length >= sampleSize
-          ? newCandidates
-          : [...newCandidates, ...pickRandomSample(activeEntries.filter(([k]) => !newKeySet.has(k)), sampleSize - newCandidates.length)];
       }
     } catch {
       // syncReport okunamazsa tüm aktif girdilerden örnekle
@@ -144,11 +141,14 @@ export async function checkLinks({ sampleSize = 20, newOnly = false, download = 
 
   const byCollection = [...new Set(activeEntries.map(([, entry]) => entry.c))];
   const samplePool = download ? activeEntries.filter(([, entry]) => entry.bytes <= 35 * 1024 ** 2) : activeEntries;
-  const first = byCollection.flatMap(collection => pickRandomSample(
-    samplePool.filter(([, entry]) => entry.c === collection), download ? 2 : 1)).slice(0, sampleSize);
-  const selected = new Set(first.map(([key]) => key));
-  const remaining = (download ? samplePool : candidates).filter(([key]) => !selected.has(key));
-  const sampled = [...first, ...pickRandomSample(remaining, sampleSize - first.length)];
+  const first = pickRandomSample(newCandidates, sampleSize);
+  const covered = new Set(first.map(([, entry]) => entry.c));
+  const representative = byCollection.filter(collection => !covered.has(collection)).flatMap(collection =>
+    pickRandomSample(samplePool.filter(([, entry]) => entry.c === collection), download ? 2 : 1));
+  const chosen = [...first, ...representative.slice(0, sampleSize - first.length)];
+  const selected = new Set(chosen.map(([key]) => key));
+  const remaining = samplePool.filter(([key]) => !selected.has(key));
+  const sampled = [...chosen, ...pickRandomSample(remaining, sampleSize - chosen.length)];
   if (download && byCollection.some(collection => !sampled.some(([, entry]) => entry.c === collection))) {
     throw new Error('Missing representative download sample');
   }
