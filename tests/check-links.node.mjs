@@ -47,6 +47,9 @@ test('standalone link checks verify the manifest revision even when the source b
   assert.deepEqual(await checkLinks({ sampleSize: 0 }), { active: 2, sampled: 0 });
   await assert.rejects(checkLinks({ snapshot: { revision: 'c'.repeat(40) }, sampleSize: 0 }),
     /does not match the manifest revision/);
+  const { verifyCollections } = await import('../scripts/verify-collections.mjs');
+  await assert.rejects(verifyCollections({ snapshot: { revision: 'c'.repeat(40) }, sampleSize: 0 }),
+    /does not match the manifest revision/);
   await writeFile(join(directory, 'sync-report.json'), JSON.stringify({ addedSample: ['skins:2'] }));
   t.mock.method(Math, 'random', () => 0.99);
   await checkLinks({ newOnly: true, sampleSize: 1 });

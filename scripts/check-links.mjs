@@ -1,10 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { PATHS, buildSourceDownloadUrl } from './config.mjs';
-import { fetchSourceTree, fetchWithRetry, sourceSnapshot } from './sync-source.mjs';
+import { fetchSourceTree, fetchWithRetry, manifestSnapshot } from './sync-source.mjs';
 import { validAssetPath } from './reconcile-downloads.mjs';
 import { downloadVerifiedPackage } from './fantome-package.mjs';
-import { isSkinSourceManifest } from '../src/skin-source.js';
 
 function parseArgs(argv) {
   let sampleSize = 20;
@@ -46,13 +45,7 @@ export async function checkLinks({ sampleSize = 20, newOnly = false, download = 
   console.log(`[check-links] Manifest doğrulanıyor (${entries.length} toplam girdi)...`);
 
   // 1. GitHub Trees API dosya listesini çek
-  if (!isSkinSourceManifest(manifest)) {
-    throw new Error('Manifest download URL does not match its upstream commit');
-  }
-  snapshot ??= await sourceSnapshot(manifest.sourceRevision);
-  if (snapshot.revision !== manifest.sourceRevision) {
-    throw new Error('Requested source snapshot does not match the manifest revision');
-  }
+  snapshot = await manifestSnapshot(manifest, snapshot);
   const treeItems = await fetchSourceTree(snapshot.revision);
   const remoteBlobs = new Map(
     treeItems

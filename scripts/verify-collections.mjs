@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchSourceTree, sourceSnapshot } from './sync-source.mjs';
+import { fetchSourceTree, manifestSnapshot } from './sync-source.mjs';
 import {
   DATA_DIR,
   PATHS,
@@ -68,13 +68,13 @@ export function catalogIdentityErrors({ skinsData, rainbowData, classicData, man
 export async function verifyCollections({ verbose = false, sampleSize = 15, snapshot } = {}) {
   console.log('====================================================');
   console.log('🔍 LOL SKIN FINDER — KOLEKSİYON VERİ DOĞRULAMA');
-  console.log('   Doğruluğun Kaynağı: GitHub Git Trees API (Canlı Ağaç)');
+  console.log('   Doğruluğun Kaynağı: Manifestte sabitlenmiş Git ağacı');
   console.log('====================================================\n');
 
   // 1. Dosyaları ve ağacı yükle
   console.log('[1/5] Git Trees ağacı ve yerel/uzak veri indeksleri çekiliyor...');
   const manifest = await loadJson(PATHS.manifest);
-  snapshot ??= await sourceSnapshot();
+  snapshot = await manifestSnapshot(manifest, snapshot);
   const [
     tree,
     skinsData,

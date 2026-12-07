@@ -1,5 +1,5 @@
 import { setTimeout as sleep } from 'node:timers/promises';
-import { skinSourceBaseUrl } from '../src/skin-source.js';
+import { isSkinSourceManifest, skinSourceBaseUrl } from '../src/skin-source.js';
 import { SKIN_SOURCE_BRANCH, SKIN_SOURCE_REPO } from './config.mjs';
 
 const api = `https://api.github.com/repos/${SKIN_SOURCE_REPO}`;
@@ -68,6 +68,16 @@ export async function sourceSnapshot(revision) {
   const baseUrl = skinSourceBaseUrl(revision);
   if (!baseUrl) throw new Error('Invalid skin source commit SHA');
   return { revision, baseUrl, index: (file) => fetchJson(baseUrl + file) };
+}
+
+export async function manifestSnapshot(manifest, snapshot) {
+  if (!isSkinSourceManifest(manifest)) {
+    throw new Error('Manifest download URL does not match its upstream commit');
+  }
+  if (snapshot && snapshot.revision !== manifest.sourceRevision) {
+    throw new Error('Requested source snapshot does not match the manifest revision');
+  }
+  return snapshot ?? sourceSnapshot(manifest.sourceRevision);
 }
 
 export async function readSourceDirectories(directories, readTree, onSplit = () => {}) {
