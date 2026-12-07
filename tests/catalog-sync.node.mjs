@@ -5,7 +5,7 @@ import { publishedSkinDownload } from '../bot/src/skin-downloads.js';
 import { verifyPackageBytes, verifyRainbowIdentity } from '../scripts/fantome-package.mjs';
 import { indexedDownloads, verifyPbeIndexCoverage } from '../scripts/prepare-fantome.mjs';
 import { reconcileDownloads } from '../scripts/reconcile-downloads.mjs';
-import { fetchWithRetry, readSourceDirectories, requireTree } from '../scripts/sync-source.mjs';
+import { fetchJson, fetchWithRetry, readSourceDirectories, requireTree } from '../scripts/sync-source.mjs';
 import { getChromaVisuals } from '../scripts/update-skins.mjs';
 import { catalogIdentityErrors } from '../scripts/verify-collections.mjs';
 import { skinSourceBaseUrl, skinSourceRepo } from '../src/skin-source.js';
@@ -171,6 +171,20 @@ test('rejects partial Git trees and never treats timeout or rate limits as remov
   await assert.rejects(fetchWithRetry(url, {
     request: async () => new Response(null, { status: 404 })
   }), /HTTP 404/);
+});
+
+test('failed JSON lookups can be retried without discarding successful results', async t => {
+  let requests = 0;
+  t.mock.method(globalThis, 'fetch', async () => {
+    if (++requests === 1) return new Response(null, { status: 404 });
+    return Response.json({ connected: true });
+  });
+
+  const url = 'https://example.test/catalog.json';
+  await assert.rejects(fetchJson(url), /HTTP 404/);
+  assert.deepEqual(await fetchJson(url), { connected: true });
+  assert.deepEqual(await fetchJson(url), { connected: true });
+  assert.equal(requests, 2);
 });
 
 test('package download must have matching ZIP structure, length and digests', () => {

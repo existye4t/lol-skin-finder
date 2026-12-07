@@ -44,11 +44,21 @@ export async function fetchWithRetry(url, { method = 'GET', github = false, requ
   }
 }
 
-export function fetchJson(url, github = false) {
-  if (!jsonRequests.has(url)) {
-    jsonRequests.set(url, fetchWithRetry(url, { github }).then(response => response.json()));
+function cacheRequest(cache, key, request) {
+  if (!cache.has(key)) {
+    cache.set(key, request().catch(error => {
+      cache.delete(key);
+      throw error;
+    }));
   }
-  return jsonRequests.get(url);
+  return cache.get(key);
+}
+
+export function fetchJson(url, github = false) {
+  return cacheRequest(jsonRequests, url, async () => {
+    const response = await fetchWithRetry(url, { github });
+    return response.json();
+  });
 }
 
 export function requireTree(value, label) {
@@ -124,10 +134,7 @@ async function buildSourceTree(revision) {
 
 export async function fetchSourceTree(revision) {
   const snapshot = await sourceSnapshot(revision);
-  if (!treeRequests.has(snapshot.revision)) {
-    treeRequests.set(snapshot.revision, buildSourceTree(snapshot.revision));
-  }
-  return treeRequests.get(snapshot.revision);
+  return cacheRequest(treeRequests, snapshot.revision, () => buildSourceTree(snapshot.revision));
 }
 
 export async function latestDataDragonVersion() {
