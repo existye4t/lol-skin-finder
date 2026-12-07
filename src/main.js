@@ -681,6 +681,9 @@ const TRANSLATIONS = {
 ========================================= */
 
 function getLang() {
+  const requested = new URLSearchParams(location.search).get('lang');
+  if (requested === 'tr' || requested === 'en') return requested;
+
   try {
     const saved = localStorage.getItem(LANG_STORAGE_KEY);
 
@@ -1058,6 +1061,12 @@ function setLang(lang) {
 
   languageSwitchTimer = window.setTimeout(() => {
     currentLang = lang;
+
+    const currentUrl = new URL(location.href);
+    if (currentUrl.searchParams.has('lang')) {
+      currentUrl.searchParams.set('lang', lang);
+      history.replaceState(history.state, '', currentUrl);
+    }
 
     try {
       localStorage.setItem(

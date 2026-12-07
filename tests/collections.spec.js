@@ -81,7 +81,7 @@ test('shared URLs expose crawler metadata and select the right collection and sk
       expect(image).toMatch(imagePattern);
     }
     await page.goto(link, { waitUntil: 'domcontentloaded' });
-    await expect(page).toHaveURL(`${site}?collection=${collection}&skin=${id}`);
+    await expect(page).toHaveURL(`${site}?collection=${collection}&skin=${id}&lang=tr`);
     await expect(page.getByRole('tab', { name: tab, exact: true })).toHaveAttribute('aria-selected', 'true');
     await expect(modal).toBeVisible();
     await expect(modal.locator('#modal-skin-id')).toContainText(id);
@@ -145,7 +145,7 @@ test('copied skin links serve card text in the language selected when copying', 
     images.push(html.match(/property="og:image" content="([^"]+)"/)?.[1]);
 
     await page.goto(copied, { waitUntil: 'domcontentloaded' });
-    await expect(page).toHaveURL(`${site}?collection=skins&skin=238038`);
+    await expect(page).toHaveURL(`${site}?collection=skins&skin=238038&lang=${lang}`);
     await expect(page.locator('#modal-skin-id')).toContainText('238038');
   }
 
@@ -154,6 +154,12 @@ test('copied skin links serve card text in the language selected when copying', 
     expect(images[1]).toMatch(/\/share-art\/[0-9a-f]+\.webp$/);
     expect(images[0]).not.toBe(images[1]);
   }
+});
+
+test('English skin share opens an English detail for a first-time visitor', async ({ page }) => {
+  await page.goto(`${site}share/skins/238038.en.html`);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('#skin-modal')).toContainText('Empyrean Zed');
 });
 
 test('top-right controls stay at the top of the document when scrolling', async ({ page }) => {

@@ -54,7 +54,7 @@ function renderSharePage(skin, collection, path, lang, brandedArt = '') {
   const shareUrl = new URL(path, site);
   if (brandedArt) shareUrl.searchParams.set('preview', sharePreviewVersion);
   const canonical = escapeHtml(shareUrl.href);
-  const target = escapeHtml(`../../?${new URLSearchParams({ collection, skin: skin.id })}`);
+  const target = escapeHtml(`../../?${new URLSearchParams({ collection, skin: skin.id, lang })}`);
   return `<!doctype html>
 <html lang="${lang}">
 <head>
