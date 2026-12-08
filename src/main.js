@@ -3651,7 +3651,7 @@ async function downloadChampionPack(championKey, { includeChromas, onProgress } 
     return true;
   });
 
-  if (championSkins.length === 0) return { skipped: 0 };
+  if (championSkins.length === 0) throw new Error('No champion pack files are available.');
 
   // ZIP içindeki klasör adı: şampiyonun ASCII adı
   const firstSkin = championSkins[0];
@@ -3743,7 +3743,7 @@ async function downloadChampionPack(championKey, { includeChromas, onProgress } 
 
   const zipInputs = results.filter(Boolean);
   if (zipInputs.length === 0) {
-    return { skipped };
+    throw new Error('All champion pack downloads failed.');
   }
 
   // 4) ZIP oluştur — girdiler zaten bellekte, assembly anında tamamlanır
