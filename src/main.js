@@ -3794,6 +3794,7 @@ function getChampionPackFileCount(championKey, includeChromas) {
  * state: 'idle' | 'progress' | 'done' | 'error'
  */
 function setPackBtnState(btn, state, vars) {
+  const handler = btn.onclick;
   btn.dataset.packState = state;
   if (state === 'idle') {
     const count = vars?.count ?? 0;
@@ -3808,13 +3809,13 @@ function setPackBtnState(btn, state, vars) {
     btn.textContent = t('championPackDone');
     btn.disabled = false;
     setTimeout(() => {
-      if (btn.dataset.packState === 'done') setPackBtnState(btn, 'idle');
+      if (btn.onclick === handler && btn.dataset.packState === 'done') setPackBtnState(btn, 'idle');
     }, 2000);
   } else if (state === 'error') {
     btn.textContent = t('championPackError');
     btn.disabled = false;
     setTimeout(() => {
-      if (btn.dataset.packState === 'error') setPackBtnState(btn, 'idle');
+      if (btn.onclick === handler && btn.dataset.packState === 'error') setPackBtnState(btn, 'idle');
     }, 3000);
   }
 }
@@ -3921,6 +3922,8 @@ function updatePackToolbarBtn() {
   const cbx     = document.getElementById('champion-pack-toolbar-chroma-checkbox');
   if (!wrapper || !btn) return;
   if (collectionState !== 'ready') {
+    btn._packChampKey = null;
+    btn.onclick = null;
     wrapper.hidden = true;
     return;
   }
@@ -3971,14 +3974,12 @@ function updatePackToolbarBtn() {
 
   // Şampiyon yoksa veya değiştiyse: sıfırla ve gizle
   if (!singleChampionKey || singleChampionKey !== btn._packChampKey || activeCollection !== btn._packCollection) {
-    if (btn.dataset.packState !== 'progress') {
-      btn.dataset.packState = '';
-      btn.disabled = false;
-      btn.textContent = '';
-      btn._packChampKey = null;
-      btn._packCollection = activeCollection;
-      btn.onclick = null;
-    }
+    btn.dataset.packState = '';
+    btn.disabled = false;
+    btn.textContent = '';
+    btn._packChampKey = null;
+    btn._packCollection = activeCollection;
+    btn.onclick = null;
     if (!singleChampionKey) {
       wrapper.hidden = true;
       return;
@@ -4004,6 +4005,7 @@ function updatePackToolbarBtn() {
     }
     wrapper.hidden = true;
     btn._packChampKey = null;
+    btn.onclick = null;
     return;
   }
 
@@ -4014,22 +4016,26 @@ function updatePackToolbarBtn() {
     btn.disabled = false;
     btn.textContent = t('championPackToolbarBtn', { count });
 
-    btn.onclick = async () => {
+    const startDownload = async () => {
       if (btn.disabled) return;
+      const isCurrent = () => btn.onclick === startDownload;
       const total = getChampionPackFileCount(singleChampionKey, packIncludeChromas);
       setPackBtnState(btn, 'progress', { done: 0, total });
       try {
         const { skipped } = await downloadChampionPack(singleChampionKey, {
           includeChromas: packIncludeChromas,
-          onProgress: (done, ttl) => setPackBtnState(btn, 'progress', { done, total: ttl })
+          onProgress: (done, ttl) => {
+            if (isCurrent()) setPackBtnState(btn, 'progress', { done, total: ttl });
+          }
         });
-        setPackBtnState(btn, 'done');
+        if (isCurrent()) setPackBtnState(btn, 'done');
         if (skipped > 0) console.info(`${skipped} dosya indirilemedi`);
       } catch (err) {
         console.error('Toolbar pack indirme hatası:', err);
-        setPackBtnState(btn, 'error');
+        if (isCurrent()) setPackBtnState(btn, 'error');
       }
     };
+    btn.onclick = startDownload;
   } else if (btn.dataset.packState === 'idle' || btn.dataset.packState === '') {
     btn.textContent = t('championPackToolbarBtn', { count });
   }
