@@ -4945,6 +4945,7 @@ const bugReportModal = document.querySelector('#bug-report-modal');
 const howToUseModal = document.querySelector('#how-to-use-modal');
 const updatesList = document.querySelector('#updates-list');
 const bugReportForm = document.querySelector('#bug-report-form');
+const bugReportSubmitBtn = bugReportForm?.querySelector('[type="submit"]');
 const bugReportSkin = document.querySelector('#bug-report-skin');
 const bugReportStatus = document.querySelector('#bug-report-status');
 const bugReportDropZone = document.querySelector('#bug-report-drop-zone');
@@ -5383,6 +5384,7 @@ document.querySelectorAll('[data-close-community-modal]').forEach((button) => {
 
 bugReportForm?.addEventListener('submit', async (event) => {
   event.preventDefault();
+  if (bugReportSubmitBtn.disabled) return;
 
   const title = String(bugReportForm.querySelector('#bug-report-title')?.value || '').trim();
   const description = String(bugReportForm.querySelector('#bug-report-description')?.value || '').trim();
@@ -5438,6 +5440,7 @@ bugReportForm?.addEventListener('submit', async (event) => {
 
   bugReportStatus.textContent = 'Gönderiliyor...';
   bugReportStatus.style.color = '';
+  bugReportSubmitBtn.disabled = true;
 
   try {
     const response = await fetch(`${apiBase}/api/bug-report`, {
@@ -5474,6 +5477,8 @@ bugReportForm?.addEventListener('submit', async (event) => {
   } catch (error) {
     bugReportStatus.textContent = 'Sunucuya bağlanılamıyor. İnternet bağlantınızı kontrol edin veya daha sonra tekrar deneyin.';
     bugReportStatus.style.color = 'var(--discord-red, #ed4245)';
+  } finally {
+    bugReportSubmitBtn.disabled = false;
   }
 });
 
@@ -5572,6 +5577,7 @@ suggestionButton?.addEventListener('click', () => {
 
 suggestionForm?.addEventListener('submit', async (event) => {
   event.preventDefault();
+  if (suggestionSubmitBtn.disabled) return;
 
   const name = String(suggestionForm.querySelector('#suggestion-name')?.value || '').trim();
   const title = String(suggestionForm.querySelector('#suggestion-title')?.value || '').trim();
