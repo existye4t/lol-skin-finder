@@ -4996,6 +4996,13 @@ function getBugReportApiBaseUrl() {
 
 const BUG_REPORT_MAX_FILE_SIZE = 8 * 1024 * 1024;
 
+function setAttachmentPreview(image, file) {
+  const previous = image.getAttribute('src');
+  if (file) image.src = URL.createObjectURL(file);
+  else image.removeAttribute('src');
+  if (previous?.startsWith('blob:')) URL.revokeObjectURL(previous);
+}
+
 function handleBugReportFileSelect(file) {
   if (!file) return;
 
@@ -5013,7 +5020,7 @@ function handleBugReportFileSelect(file) {
   }
 
   bugReportSelectedFile = file;
-  bugReportPreviewImg.src = URL.createObjectURL(file);
+  setAttachmentPreview(bugReportPreviewImg, file);
   bugReportFilePreview.hidden = false;
   bugReportDropZone.querySelector('.bug-report-drop-zone-content').style.display = 'none';
   bugReportStatus.textContent = '';
@@ -5021,10 +5028,9 @@ function handleBugReportFileSelect(file) {
 }
 
 function clearBugReportFile() {
-  if (bugReportPreviewImg.src) URL.revokeObjectURL(bugReportPreviewImg.src);
   bugReportSelectedFile = null;
   bugReportImageInput.value = '';
-  bugReportPreviewImg.src = '';
+  setAttachmentPreview(bugReportPreviewImg, null);
   bugReportFilePreview.hidden = true;
   bugReportDropZone.querySelector('.bug-report-drop-zone-content').style.display = '';
 }
@@ -5512,7 +5518,7 @@ function handleSuggestionFileSelect(file) {
   }
 
   suggestionSelectedFile = file;
-  suggestionPreviewImg.src = URL.createObjectURL(file);
+  setAttachmentPreview(suggestionPreviewImg, file);
   suggestionFilePreview.hidden = false;
   suggestionDropZone.querySelector('.suggestion-drop-zone-content').style.display = 'none';
   suggestionStatus.textContent = '';
@@ -5520,10 +5526,9 @@ function handleSuggestionFileSelect(file) {
 }
 
 function clearSuggestionFile() {
-  if (suggestionPreviewImg.src) URL.revokeObjectURL(suggestionPreviewImg.src);
   suggestionSelectedFile = null;
   suggestionImageInput.value = '';
-  suggestionPreviewImg.src = '';
+  setAttachmentPreview(suggestionPreviewImg, null);
   suggestionFilePreview.hidden = true;
   suggestionDropZone.querySelector('.suggestion-drop-zone-content').style.display = '';
 }
