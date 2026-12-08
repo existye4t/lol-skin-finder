@@ -3834,6 +3834,7 @@ function renderChampionPackBlock(skin) {
   const countWithout = getChampionPackFileCount(championKey, false);
   const countWith = getChampionPackFileCount(championKey, true);
 
+  block.replaceChildren();
   if (countWithout === 0 && countWith === 0) {
     block.hidden = true;
     return;
@@ -3843,9 +3844,6 @@ function renderChampionPackBlock(skin) {
 
   // Başlık
   const champDisplay = getLocalizedChampionName(skin);
-
-  // Mevcut içeriği temizle
-  block.innerHTML = '';
 
   const heading = document.createElement('p');
   heading.className = 'champion-pack-heading';
@@ -3888,19 +3886,19 @@ function renderChampionPackBlock(skin) {
 
   btn.addEventListener('click', async () => {
     if (btn.disabled) return;
+    block.querySelector('.champion-pack-skipped')?.remove();
     setPackBtnState(btn, 'progress', { done: 0, total: packIncludeChromas ? countWith : countWithout });
     try {
       const { skipped } = await downloadChampionPack(championKey, {
         includeChromas: packIncludeChromas,
         onProgress: (done, total) => setPackBtnState(btn, 'progress', { done, total })
       });
+      if (!block.contains(btn)) return;
       setPackBtnState(btn, 'done');
       if (skipped > 0) {
         const notice = document.createElement('p');
         notice.className = 'champion-pack-skipped';
         notice.textContent = t('championPackSkipped', { count: skipped });
-        // Var olan notice'i temizle
-        block.querySelectorAll('.champion-pack-skipped').forEach(el => el.remove());
         block.appendChild(notice);
       }
     } catch (err) {
