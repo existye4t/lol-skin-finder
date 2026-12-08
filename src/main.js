@@ -3703,6 +3703,7 @@ async function downloadChampionPack(championKey, { includeChromas, onProgress } 
           return null;
         }
         if (res.status === 429 || res.status >= 500) {
+          if (attempt + 1 === PACK_MAX_RETRIES) return null;
           const retryAfter = Number(res.headers?.get?.('retry-after')) || 0;
           const backoffMs = retryAfter > 0 ? retryAfter * 1000 : 350 * Math.pow(2, attempt);
           await new Promise((r) => setTimeout(r, backoffMs));
