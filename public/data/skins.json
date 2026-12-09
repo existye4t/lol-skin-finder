@@ -1,8 +1,8 @@
 {
-  "version": "16.23.1",
+  "version": "16.24.1",
   "patch": "16.23",
   "pbePatch": "16.24",
-  "updatedAt": "2026-11-24T11:29:44.252Z",
+  "updatedAt": "2026-12-09T11:36:39.212Z",
   "skins": [
     {
       "id": "876045",
@@ -12274,7 +12274,7 @@
       "championEn": "Rammus",
       "championId": "Rammus",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Rammus_35.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_centered_35.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/rammus/skins/skin35/images/rammus_splash_centered_35.jpg",
       "hasClassic": true
     },
     {
@@ -22550,7 +22550,7 @@
       "championEn": "Blitzcrank",
       "championId": "Blitzcrank",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Blitzcrank_75.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_centered_75.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin75/images/blitzcrank_splash_centered_75.jpg",
       "hasClassic": true
     },
     {
@@ -31995,7 +31995,7 @@
       "championEn": "Blitzcrank",
       "championId": "Blitzcrank",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Blitzcrank_76.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_centered_76.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin76/images/blitzcrank_splash_centered_76.jpg",
       "hasClassic": true
     },
     {
@@ -36178,7 +36178,7 @@
       "championEn": "Annie",
       "championId": "Annie",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Annie_60.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_centered_60.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_annie/skins/skin60/images/jade_annie_splash_centered_60.jpg",
       "hasClassic": true
     },
     {
@@ -55773,7 +55773,7 @@
       "championEn": "Alistar",
       "championId": "Alistar",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_49.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_centered_49.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jade_alistar/skins/skin49/images/jade_alistar_splash_centered_49.jpg",
       "hasClassic": true
     },
     {
@@ -57831,9 +57831,8 @@
       "nameEn": "Snow Day Volibear",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_centered_38.skins_volibear_skin38.jpg",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_centered_38.skins_volibear_skin38.jpg",
-      "isPbe": true
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_38.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin38/images/volibear_splash_centered_38.skins_volibear_skin38.jpg"
     },
     {
       "id": "106045",
@@ -57845,11 +57844,10 @@
       "nameEn": "Snow Day Volibear (Pearl)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin45/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin45/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_45.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin45/chromapreview.chroma_volibear_polarbear.png",
       "color": "#ECF9F8",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106044",
@@ -57861,11 +57859,10 @@
       "nameEn": "Snow Day Volibear (Obsidian)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin44/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin44/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_44.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin44/chromapreview.chroma_volibear_polarbear.png",
       "color": "#27211C",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106043",
@@ -57877,11 +57874,10 @@
       "nameEn": "Snow Day Volibear (Rose Quartz)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin43/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin43/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_43.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin43/chromapreview.chroma_volibear_polarbear.png",
       "color": "#E58BA5",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106040",
@@ -57893,11 +57889,10 @@
       "nameEn": "Snow Day Volibear (Sapphire)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin40/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin40/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_40.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin40/chromapreview.chroma_volibear_polarbear.png",
       "color": "#2756CE",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106042",
@@ -57909,11 +57904,10 @@
       "nameEn": "Snow Day Volibear (Tanzanite)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin42/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin42/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_42.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin42/chromapreview.chroma_volibear_polarbear.png",
       "color": "#54209B",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106041",
@@ -57925,11 +57919,10 @@
       "nameEn": "Snow Day Volibear (Citrine)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin41/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin41/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_41.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin41/chromapreview.chroma_volibear_polarbear.png",
       "color": "#DF9117",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106039",
@@ -57941,11 +57934,10 @@
       "nameEn": "Snow Day Volibear (Ruby)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin39/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin39/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_39.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin39/chromapreview.chroma_volibear_polarbear.png",
       "color": "#D33528",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "106046",
@@ -57957,11 +57949,10 @@
       "nameEn": "Snow Day Volibear (Emerald)",
       "championEn": "Volibear",
       "championId": "Volibear",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin46/chromapreview.chroma_volibear_polarbear.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin46/chromapreview.chroma_volibear_polarbear.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_46.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/volibear/skins/skin46/chromapreview.chroma_volibear_polarbear.png",
       "color": "#2DA130",
-      "parentSkinId": "106038",
-      "isPbe": true
+      "parentSkinId": "106038"
     },
     {
       "id": "115004",
@@ -59990,9 +59981,8 @@
       "nameEn": "Winter Wonder Nami",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_centered_69.skins_nami_skin69.jpg",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_centered_69.skins_nami_skin69.jpg",
-      "isPbe": true
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_69.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin69/images/nami_splash_centered_69.skins_nami_skin69.jpg"
     },
     {
       "id": "267072",
@@ -60004,11 +59994,10 @@
       "nameEn": "Winter Wonder Nami (Amethyst)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin72/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin72/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_72.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin72/chromapreview.chroma_nami_winter.png",
       "color": "#9C68D7",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267076",
@@ -60020,11 +60009,10 @@
       "nameEn": "Winter Wonder Nami (Pearl)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin76/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin76/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_76.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin76/chromapreview.chroma_nami_winter.png",
       "color": "#ECF9F8",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267071",
@@ -60036,11 +60024,10 @@
       "nameEn": "Winter Wonder Nami (Catseye)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin71/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin71/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_71.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin71/chromapreview.chroma_nami_winter.png",
       "color": "#FFEE59",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267077",
@@ -60052,11 +60039,10 @@
       "nameEn": "Winter Wonder Nami (Obsidian)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin77/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin77/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_77.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin77/chromapreview.chroma_nami_winter.png",
       "color": "#27211C",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267075",
@@ -60068,11 +60054,10 @@
       "nameEn": "Winter Wonder Nami (Rose Quartz)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin75/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin75/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_75.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin75/chromapreview.chroma_nami_winter.png",
       "color": "#E58BA5",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267074",
@@ -60084,11 +60069,10 @@
       "nameEn": "Winter Wonder Nami (Turquoise)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin74/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin74/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_74.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin74/chromapreview.chroma_nami_winter.png",
       "color": "#73BFBE",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267070",
@@ -60100,11 +60084,10 @@
       "nameEn": "Winter Wonder Nami (Ruby)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin70/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin70/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_70.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin70/chromapreview.chroma_nami_winter.png",
       "color": "#D33528",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "267073",
@@ -60116,11 +60099,10 @@
       "nameEn": "Winter Wonder Nami (Emerald)",
       "championEn": "Nami",
       "championId": "Nami",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin73/chromapreview.chroma_nami_winter.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin73/chromapreview.chroma_nami_winter.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_73.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/nami/skins/skin73/chromapreview.chroma_nami_winter.png",
       "color": "#2DA130",
-      "parentSkinId": "267069",
-      "isPbe": true
+      "parentSkinId": "267069"
     },
     {
       "id": "518001",
@@ -67271,6 +67253,148 @@
       "hasClassic": true
     },
     {
+      "id": "895030",
+      "skinNum": 30,
+      "name": "Kozmik Karanlık Nilah",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_centered_30.skins_nilah_skin30.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin30/images/nilah_splash_centered_30.skins_nilah_skin30.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "895032",
+      "skinNum": 32,
+      "name": "Kozmik Karanlık Nilah (Deniz Mavisi)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Deniz Mavisi)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Aquamarine)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin32/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin32/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#6ABBEE",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895034",
+      "skinNum": 34,
+      "name": "Kozmik Karanlık Nilah (İnci Beyazı)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (İnci Beyazı)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Pearl)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin34/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin34/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#ECF9F8",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895036",
+      "skinNum": 36,
+      "name": "Kozmik Karanlık Nilah (Kedigözü)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Kedigözü)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Catseye)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin36/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin36/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#FFEE59",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895033",
+      "skinNum": 33,
+      "name": "Kozmik Karanlık Nilah (Obsidiyen)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Obsidiyen)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Obsidian)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin33/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin33/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#27211C",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895035",
+      "skinNum": 35,
+      "name": "Kozmik Karanlık Nilah (Pembe Kuvars)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Pembe Kuvars)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Rose Quartz)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin35/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin35/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#E58BA5",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895037",
+      "skinNum": 37,
+      "name": "Kozmik Karanlık Nilah (Turkuvaz)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Turkuvaz)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Turquoise)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin37/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin37/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#73BFBE",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895031",
+      "skinNum": 31,
+      "name": "Kozmik Karanlık Nilah (Yakut)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Yakut)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Ruby)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin31/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin31/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#D33528",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
+      "id": "895038",
+      "skinNum": 38,
+      "name": "Kozmik Karanlık Nilah (Zümrüt)",
+      "champion": "Nilah",
+      "nameTr": "Kozmik Karanlık Nilah (Zümrüt)",
+      "championTr": "Nilah",
+      "nameEn": "Dark Cosmic Nilah (Emerald)",
+      "championEn": "Nilah",
+      "championId": "Nilah",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin38/chromapreview.chroma_nilah_darkcosmic.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/nilah/skins/skin38/chromapreview.chroma_nilah_darkcosmic.png",
+      "color": "#2DA130",
+      "parentSkinId": "895030",
+      "isPbe": true
+    },
+    {
       "id": "202037",
       "skinNum": 37,
       "name": "Kozmik Karanlık Yok Oluş Jhin",
@@ -71046,7 +71170,7 @@
       "championEn": "Kayle",
       "championId": "Kayle",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Kayle_88.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_centered_88.project_jade.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/kayle/skins/skin88/images/kayle_splash_centered_88.jpg",
       "hasClassic": true,
       "forms": [
         {
@@ -71168,11 +71292,10 @@
       "nameEn": "Sacred Sword Janna (Windborn)",
       "championEn": "Janna",
       "championId": "Janna",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin74/chromapreview.chroma_janna_poetry.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin74/chromapreview.chroma_janna_poetry.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Janna_74.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin74/chromapreview.chroma_janna_poetry.png",
       "color": "#A9E3EF",
-      "parentSkinId": "40008",
-      "isPbe": true
+      "parentSkinId": "40008"
     },
     {
       "id": "16002",
@@ -90681,7 +90804,7 @@
       "championEn": "Jax",
       "championId": "Jax",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jax_42.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_centered_42.skins_jax_skin42.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_centered_42.jpg",
       "hasRainbow": true,
       "hasClassic": true
     },
@@ -90712,7 +90835,7 @@
       "championEn": "Veigar",
       "championId": "Veigar",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Veigar_67.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_centered_67.skins_veigar_skin67.jpg"
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/veigar/skins/skin67/images/veigar_splash_centered_67.jpg"
     },
     {
       "id": "45068",
@@ -94424,6 +94547,22 @@
       "color": "#E58BA5",
       "parentSkinId": "103027",
       "hasClassic": true
+    },
+    {
+      "id": "103106",
+      "skinNum": 106,
+      "name": "Ruh Çiçeği Ahri (Soluk Yeşim)",
+      "champion": "Ahri",
+      "nameTr": "Ruh Çiçeği Ahri (Soluk Yeşim)",
+      "championTr": "Ahri",
+      "nameEn": "Spirit Blossom Ahri (Palejade)",
+      "championEn": "Ahri",
+      "championId": "Ahri",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin106/chromapreview.chroma_ahri_spiritblossom.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/ahri/skins/skin106/chromapreview.chroma_ahri_spiritblossom.png",
+      "color": "#ACCAC5",
+      "parentSkinId": "103027",
+      "isPbe": true
     },
     {
       "id": "103062",
@@ -98682,6 +98821,22 @@
       "parentSkinId": "67014"
     },
     {
+      "id": "67075",
+      "skinNum": 75,
+      "name": "Ruh Çiçeği Vayne (Soluk Yeşim)",
+      "champion": "Vayne",
+      "nameTr": "Ruh Çiçeği Vayne (Soluk Yeşim)",
+      "championTr": "Vayne",
+      "nameEn": "Spirit Blossom Vayne (Palejade)",
+      "championEn": "Vayne",
+      "championId": "Vayne",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin75/chromapreview.chroma_vayne_spiritblossom.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/vayne/skins/skin75/chromapreview.chroma_vayne_spiritblossom.png",
+      "color": "#ACCBC7",
+      "parentSkinId": "67014",
+      "isPbe": true
+    },
+    {
       "id": "67020",
       "skinNum": 20,
       "name": "Ruh Çiçeği Vayne (Tanzanit)",
@@ -98961,6 +99116,22 @@
       "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin06/chromapreview.chromaassetmigration.png",
       "color": "#E58BA5",
       "parentSkinId": "777001"
+    },
+    {
+      "id": "777087",
+      "skinNum": 87,
+      "name": "Ruh Çiçeği Yone (Soluk Yeşim)",
+      "champion": "Yone",
+      "nameTr": "Ruh Çiçeği Yone (Soluk Yeşim)",
+      "championTr": "Yone",
+      "nameEn": "Spirit Blossom Yone (PaleJade)",
+      "championEn": "Yone",
+      "championId": "Yone",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin87/chromapreview.chroma_yone_spiritblossom.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yone/skins/skin87/chromapreview.chroma_yone_spiritblossom.png",
+      "color": "#ACCAC5",
+      "parentSkinId": "777001",
+      "isPbe": true
     },
     {
       "id": "777007",
@@ -111508,6 +111679,36 @@
       "parentSkinId": "35008"
     },
     {
+      "id": "901020",
+      "skinNum": 20,
+      "name": "Sonsuz Karanlık Smolder",
+      "champion": "Smolder",
+      "nameTr": "Sonsuz Karanlık Smolder",
+      "championTr": "Smolder",
+      "nameEn": "Dark Star Smolder",
+      "championEn": "Smolder",
+      "championId": "Smolder",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_centered_20.skins_smolder_skin20.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin20/images/smolder_splash_centered_20.skins_smolder_skin20.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "901021",
+      "skinNum": 21,
+      "name": "Sonsuz Karanlık Smolder (Kuvvetli)",
+      "champion": "Smolder",
+      "nameTr": "Sonsuz Karanlık Smolder (Kuvvetli)",
+      "championTr": "Smolder",
+      "nameEn": "Dark Star Smolder (Vivid)",
+      "championEn": "Smolder",
+      "championId": "Smolder",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin21/chromapreview.chroma_smolder_darkstar.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/smolder/skins/skin21/chromapreview.chroma_smolder_darkstar.png",
+      "color": "#94C4FA",
+      "parentSkinId": "901020",
+      "isPbe": true
+    },
+    {
       "id": "517046",
       "skinNum": 46,
       "name": "Sonsuz Karanlık Sylas",
@@ -116772,9 +116973,8 @@
       "nameEn": "Victorious Riven",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_centered_73.skins_riven_skin73.jpg",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_centered_73.skins_riven_skin73.jpg",
-      "isPbe": true
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_73.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_centered_73.skins_riven_skin73.jpg"
     },
     {
       "id": "92076",
@@ -116786,11 +116986,10 @@
       "nameEn": "Victorious Riven (Gold)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin76/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin76/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_76.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin76/chromapreview.chroma_riven_victorious.png",
       "color": "#D9C445",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92074",
@@ -116802,11 +117001,10 @@
       "nameEn": "Victorious Riven (Bronze)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin74/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin74/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_74.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin74/chromapreview.chroma_riven_victorious.png",
       "color": "#764D43",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92079",
@@ -116818,11 +117016,10 @@
       "nameEn": "Victorious Riven (Diamond)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin79/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin79/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_79.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin79/chromapreview.chroma_riven_victorious.png",
       "color": "#65337F",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92075",
@@ -116834,11 +117031,10 @@
       "nameEn": "Victorious Riven (Silver)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin75/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin75/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_75.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin75/chromapreview.chroma_riven_victorious.png",
       "color": "#AAB5BA",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92077",
@@ -116850,11 +117046,10 @@
       "nameEn": "Victorious Riven (Platinum)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin77/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin77/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_77.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin77/chromapreview.chroma_riven_victorious.png",
       "color": "#55CDE5",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92082",
@@ -116866,11 +117061,10 @@
       "nameEn": "Victorious Riven (Challenger)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin82/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin82/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_82.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin82/chromapreview.chroma_riven_victorious.png",
       "color": "#1D62C8",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92080",
@@ -116882,11 +117076,10 @@
       "nameEn": "Victorious Riven (Master)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin80/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin80/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_80.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin80/chromapreview.chroma_riven_victorious.png",
       "color": "#9D228D",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92081",
@@ -116898,11 +117091,10 @@
       "nameEn": "Victorious Riven (Grandmaster)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin81/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin81/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_81.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin81/chromapreview.chroma_riven_victorious.png",
       "color": "#B31316",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "92078",
@@ -116914,11 +117106,10 @@
       "nameEn": "Victorious Riven (Emerald)",
       "championEn": "Riven",
       "championId": "Riven",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin78/chromapreview.chroma_riven_victorious.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin78/chromapreview.chroma_riven_victorious.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_78.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin78/chromapreview.chroma_riven_victorious.png",
       "color": "#26854C",
-      "parentSkinId": "92073",
-      "isPbe": true
+      "parentSkinId": "92073"
     },
     {
       "id": "13004",
@@ -122732,6 +122923,148 @@
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Corki_1.jpg",
       "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/corki/skins/skin01/images/corki_splash_centered_1.jpg",
       "hasClassic": true
+    },
+    {
+      "id": "31050",
+      "skinNum": 50,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_centered_50.skins_chogath_skin50.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin50/images/chogath_splash_centered_50.skins_chogath_skin50.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "31057",
+      "skinNum": 57,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (İnci Beyazı)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (İnci Beyazı)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Pearl)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin57/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin57/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#ECF9F8",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31058",
+      "skinNum": 58,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Obsidiyen)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Obsidiyen)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Obsidian)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin58/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin58/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#27211C",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31054",
+      "skinNum": 54,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Pembe Kuvars)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Pembe Kuvars)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Rose Quartz)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin54/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin54/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#E58BA5",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31056",
+      "skinNum": 56,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Tanzanit)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Tanzanit)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Tanzanite)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin56/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin56/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#54209B",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31055",
+      "skinNum": 55,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Turkuvaz)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Turkuvaz)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Turquoise)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin55/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin55/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#73BFBE",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31052",
+      "skinNum": 52,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Turuncu)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Turuncu)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Citrine)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin52/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin52/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#DF9117",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31051",
+      "skinNum": 51,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Yakut)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Yakut)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Ruby)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin51/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin51/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#D33528",
+      "parentSkinId": "31050",
+      "isPbe": true
+    },
+    {
+      "id": "31053",
+      "skinNum": 53,
+      "name": "Uğursuz Koruluk Zehirçene Cho'Gath (Zümrüt)",
+      "champion": "Cho'Gath",
+      "nameTr": "Uğursuz Koruluk Zehirçene Cho'Gath (Zümrüt)",
+      "championTr": "Cho'Gath",
+      "nameEn": "Twisted Treeline Vilemaw Cho'Gath (Emerald)",
+      "championEn": "Cho'Gath",
+      "championId": "Chogath",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin53/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/chogath/skins/skin53/chromapreview.chroma_chogath_twistedtreelinevilemaw.png",
+      "color": "#2DA130",
+      "parentSkinId": "31050",
+      "isPbe": true
     },
     {
       "id": "38004",
@@ -136257,9 +136590,8 @@
       "nameEn": "Santa Yorick",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_centered_59.skins_yorick_skin59.jpg",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_centered_59.skins_yorick_skin59.jpg",
-      "isPbe": true
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_59.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin59/images/yorick_splash_centered_59.skins_yorick_skin59.jpg"
     },
     {
       "id": "83066",
@@ -136271,11 +136603,10 @@
       "nameEn": "Santa Yorick (Pearl)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin66/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin66/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_66.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin66/chromapreview.chroma_yorick_santa.png",
       "color": "#ECF9F8",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83062",
@@ -136287,11 +136618,10 @@
       "nameEn": "Santa Yorick (Catseye)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin62/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin62/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_62.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin62/chromapreview.chroma_yorick_santa.png",
       "color": "#FFEE59",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83065",
@@ -136303,11 +136633,10 @@
       "nameEn": "Santa Yorick (Obsidian)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin65/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin65/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_65.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin65/chromapreview.chroma_yorick_santa.png",
       "color": "#27211C",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83064",
@@ -136319,11 +136648,10 @@
       "nameEn": "Santa Yorick (Rose Quartz)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin64/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin64/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_64.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin64/chromapreview.chroma_yorick_santa.png",
       "color": "#E58BA5",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83061",
@@ -136335,11 +136663,10 @@
       "nameEn": "Santa Yorick (Sapphire)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin61/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin61/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_61.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin61/chromapreview.chroma_yorick_santa.png",
       "color": "#2756CE",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83063",
@@ -136351,11 +136678,10 @@
       "nameEn": "Santa Yorick (Tanzanite)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin63/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin63/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_63.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin63/chromapreview.chroma_yorick_santa.png",
       "color": "#54209B",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83060",
@@ -136367,11 +136693,10 @@
       "nameEn": "Santa Yorick (Ruby)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin60/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin60/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_60.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin60/chromapreview.chroma_yorick_santa.png",
       "color": "#D33528",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "83067",
@@ -136383,11 +136708,10 @@
       "nameEn": "Santa Yorick (Emerald)",
       "championEn": "Yorick",
       "championId": "Yorick",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin67/chromapreview.chroma_yorick_santa.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin67/chromapreview.chroma_yorick_santa.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_67.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/yorick/skins/skin67/chromapreview.chroma_yorick_santa.png",
       "color": "#2DA130",
-      "parentSkinId": "83059",
-      "isPbe": true
+      "parentSkinId": "83059"
     },
     {
       "id": "119003",
@@ -136582,11 +136906,10 @@
       "nameEn": "Divine Sword Irelia (Cloudmist)",
       "championEn": "Irelia",
       "championId": "Irelia",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/irelia/skins/skin73/chromapreview.chroma_irelia_poetry.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/irelia/skins/skin73/chromapreview.chroma_irelia_poetry.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Irelia_73.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/irelia/skins/skin73/chromapreview.chroma_irelia_poetry.png",
       "color": "#DEC78B",
-      "parentSkinId": "39006",
-      "isPbe": true
+      "parentSkinId": "39006"
     },
     {
       "id": "39009",
@@ -137372,11 +137695,10 @@
       "nameEn": "Immortal Journey Soraka (Halcyon)",
       "championEn": "Soraka",
       "championId": "Soraka",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/skins/skin72/chromapreview.chroma_soraka_poetry.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/skins/skin72/chromapreview.chroma_soraka_poetry.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Soraka_72.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/soraka/skins/skin72/chromapreview.chroma_soraka_poetry.png",
       "color": "#A3DED2",
-      "parentSkinId": "16037",
-      "isPbe": true
+      "parentSkinId": "16037"
     },
     {
       "id": "16042",
@@ -138107,11 +138429,10 @@
       "nameEn": "Soaring Sword Fiora (Aureate)",
       "championEn": "Fiora",
       "championId": "Fiora",
-      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin109/chromapreview.chroma_fiora_poetry.png",
-      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin109/chromapreview.chroma_fiora_poetry.png",
+      "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Fiora_109.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin109/chromapreview.chroma_fiora_poetry.png",
       "color": "#D1C37C",
-      "parentSkinId": "114022",
-      "isPbe": true
+      "parentSkinId": "114022"
     },
     {
       "id": "51039",
@@ -138329,6 +138650,328 @@
       "championId": "Zilean",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Zilean_4.jpg",
       "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/zilean/skins/skin04/images/zilean_splash_centered_4.jpg"
+    },
+    {
+      "id": "266041",
+      "skinNum": 41,
+      "name": "Zamansız Aatrox",
+      "champion": "Aatrox",
+      "nameTr": "Zamansız Aatrox",
+      "championTr": "Aatrox",
+      "nameEn": "Timeless Aatrox",
+      "championEn": "Aatrox",
+      "championId": "Aatrox",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_centered_9.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/aatrox/skins/skin09/images/aatrox_splash_centered_9.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "34065",
+      "skinNum": 65,
+      "name": "Zamansız Anivia",
+      "champion": "Anivia",
+      "nameTr": "Zamansız Anivia",
+      "championTr": "Anivia",
+      "nameEn": "Timeless Anivia",
+      "championEn": "Anivia",
+      "championId": "Anivia",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_centered_46.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/anivia/skins/skin46/images/anivia_splash_centered_46.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "53077",
+      "skinNum": 77,
+      "name": "Zamansız Blitzcrank",
+      "champion": "Blitzcrank",
+      "nameTr": "Zamansız Blitzcrank",
+      "championTr": "Blitzcrank",
+      "nameEn": "Timeless Blitzcrank",
+      "championEn": "Blitzcrank",
+      "championId": "Blitzcrank",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_centered_36.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/blitzcrank/skins/skin36/images/blitzcrank_splash_centered_36.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "201061",
+      "skinNum": 61,
+      "name": "Zamansız Braum",
+      "champion": "Braum",
+      "nameTr": "Zamansız Braum",
+      "championTr": "Braum",
+      "nameEn": "Timeless Braum",
+      "championEn": "Braum",
+      "championId": "Braum",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_centered_51.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/braum/skins/skin51/images/braum_splash_centered_51.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "119078",
+      "skinNum": 78,
+      "name": "Zamansız Draven",
+      "champion": "Draven",
+      "nameTr": "Zamansız Draven",
+      "championTr": "Draven",
+      "nameEn": "Timeless Draven",
+      "championEn": "Draven",
+      "championId": "Draven",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_centered_68.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/draven/skins/skin68/images/draven_splash_centered_68.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "60036",
+      "skinNum": 36,
+      "name": "Zamansız Elise",
+      "champion": "Elise",
+      "nameTr": "Zamansız Elise",
+      "championTr": "Elise",
+      "nameEn": "Timeless Elise",
+      "championEn": "Elise",
+      "championId": "Elise",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_centered_2.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/elise/skins/skin02/images/elise_splash_centered_2.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "114110",
+      "skinNum": 110,
+      "name": "Zamansız Fiora",
+      "champion": "Fiora",
+      "nameTr": "Zamansız Fiora",
+      "championTr": "Fiora",
+      "nameEn": "Timeless Fiora",
+      "championEn": "Fiora",
+      "championId": "Fiora",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_centered_98.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/fiora/skins/skin98/images/fiora_splash_centered_98.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "104056",
+      "skinNum": 56,
+      "name": "Zamansız Graves",
+      "champion": "Graves",
+      "nameTr": "Zamansız Graves",
+      "championTr": "Graves",
+      "nameEn": "Timeless Graves",
+      "championEn": "Graves",
+      "championId": "Graves",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_centered_14.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/graves/skins/skin14/images/graves_splash_centered_14.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "40075",
+      "skinNum": 75,
+      "name": "Zamansız Janna",
+      "champion": "Janna",
+      "nameTr": "Zamansız Janna",
+      "championTr": "Janna",
+      "nameEn": "Timeless Janna",
+      "championEn": "Janna",
+      "championId": "Janna",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_centered_4.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/janna/skins/skin04/images/janna_splash_centered_4.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "59057",
+      "skinNum": 57,
+      "name": "Zamansız Jarvan IV",
+      "champion": "Jarvan IV",
+      "nameTr": "Zamansız Jarvan IV",
+      "championTr": "Jarvan IV",
+      "nameEn": "Timeless Jarvan IV",
+      "championEn": "Jarvan IV",
+      "championId": "JarvanIV",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_centered_4.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/jarvaniv/skins/skin04/images/jarvaniv_splash_centered_4.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "96067",
+      "skinNum": 67,
+      "name": "Zamansız Kog'Maw",
+      "champion": "Kog'Maw",
+      "nameTr": "Zamansız Kog'Maw",
+      "championTr": "Kog'Maw",
+      "nameEn": "Timeless Kog'Maw",
+      "championEn": "Kog'Maw",
+      "championId": "KogMaw",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_centered_55.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/kogmaw/skins/skin55/images/kogmaw_splash_centered_55.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "236073",
+      "skinNum": 73,
+      "name": "Zamansız Lucian",
+      "champion": "Lucian",
+      "nameTr": "Zamansız Lucian",
+      "championTr": "Lucian",
+      "nameEn": "Timeless Lucian",
+      "championEn": "Lucian",
+      "championId": "Lucian",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_centered_25.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/lucian/skins/skin25/images/lucian_splash_centered_25.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "57037",
+      "skinNum": 37,
+      "name": "Zamansız Maokai",
+      "champion": "Maokai",
+      "nameTr": "Zamansız Maokai",
+      "championTr": "Maokai",
+      "nameEn": "Timeless Maokai",
+      "championEn": "Maokai",
+      "championId": "Maokai",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_centered_7.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/maokai/skins/skin07/images/maokai_splash_centered_7.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "11117",
+      "skinNum": 117,
+      "name": "Zamansız Master Yi",
+      "champion": "Master Yi",
+      "nameTr": "Zamansız Master Yi",
+      "championTr": "Master Yi",
+      "nameEn": "Timeless Master Yi",
+      "championEn": "Master Yi",
+      "championId": "MasterYi",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_centered_106.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/masteryi/skins/skin106/images/masteryi_splash_centered_106.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "25085",
+      "skinNum": 85,
+      "name": "Zamansız Morgana",
+      "champion": "Morgana",
+      "nameTr": "Zamansız Morgana",
+      "championTr": "Morgana",
+      "nameEn": "Timeless Morgana",
+      "championEn": "Morgana",
+      "championId": "Morgana",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_centered_6.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/morgana/skins/skin06/images/morgana_splash_centered_6.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "61043",
+      "skinNum": 43,
+      "name": "Zamansız Orianna",
+      "champion": "Orianna",
+      "nameTr": "Zamansız Orianna",
+      "championTr": "Orianna",
+      "nameEn": "Timeless Orianna",
+      "championEn": "Orianna",
+      "championId": "Orianna",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_centered_8.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/orianna/skins/skin08/images/orianna_splash_centered_8.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "107059",
+      "skinNum": 59,
+      "name": "Zamansız Rengar",
+      "champion": "Rengar",
+      "nameTr": "Zamansız Rengar",
+      "championTr": "Rengar",
+      "nameEn": "Timeless Rengar",
+      "championEn": "Rengar",
+      "championId": "Rengar",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_centered_49.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/rengar/skins/skin49/images/rengar_splash_centered_49.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "92083",
+      "skinNum": 83,
+      "name": "Zamansız Riven",
+      "champion": "Riven",
+      "nameTr": "Zamansız Riven",
+      "championTr": "Riven",
+      "nameEn": "Timeless Riven",
+      "championEn": "Riven",
+      "championId": "Riven",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_centered_73.skins_riven_skin73.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/riven/skins/skin73/images/riven_splash_centered_73.skins_riven_skin73.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "113057",
+      "skinNum": 57,
+      "name": "Zamansız Sejuani",
+      "champion": "Sejuani",
+      "nameTr": "Zamansız Sejuani",
+      "championTr": "Sejuani",
+      "nameEn": "Timeless Sejuani",
+      "championEn": "Sejuani",
+      "championId": "Sejuani",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_centered_36.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sejuani/skins/skin36/images/sejuani_splash_centered_36.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "15081",
+      "skinNum": 81,
+      "name": "Zamansız Sivir",
+      "champion": "Sivir",
+      "nameTr": "Zamansız Sivir",
+      "championTr": "Sivir",
+      "nameEn": "Timeless Sivir",
+      "championEn": "Sivir",
+      "championId": "Sivir",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_centered_8.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sivir/skins/skin08/images/sivir_splash_centered_8.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "37078",
+      "skinNum": 78,
+      "name": "Zamansız Sona",
+      "champion": "Sona",
+      "nameTr": "Zamansız Sona",
+      "championTr": "Sona",
+      "nameEn": "Timeless Sona",
+      "championEn": "Sona",
+      "championId": "Sona",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_centered_56.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin56/images/sona_splash_centered_56.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "23047",
+      "skinNum": 47,
+      "name": "Zamansız Tryndamere",
+      "champion": "Tryndamere",
+      "nameTr": "Zamansız Tryndamere",
+      "championTr": "Tryndamere",
+      "nameEn": "Timeless Tryndamere",
+      "championEn": "Tryndamere",
+      "championId": "Tryndamere",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_centered_27.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/tryndamere/skins/skin27/images/tryndamere_splash_centered_27.jpg",
+      "isPbe": true
+    },
+    {
+      "id": "4055",
+      "skinNum": 55,
+      "name": "Zamansız Twisted Fate",
+      "champion": "Twisted Fate",
+      "nameTr": "Zamansız Twisted Fate",
+      "championTr": "Twisted Fate",
+      "nameEn": "Timeless Twisted Fate",
+      "championEn": "Twisted Fate",
+      "championId": "TwistedFate",
+      "image": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_centered_45.jpg",
+      "imageFallback": "https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/assets/characters/twistedfate/skins/skin45/images/twistedfate_splash_centered_45.jpg",
+      "isPbe": true
     },
     {
       "id": "147004",

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T11:29:39.680Z",
+  "generatedAt": "2026-12-09T11:36:33.012Z",
   "sourceRevision": "0abe35b4118b09f59b4d4c5d71e0df76d174e3b2",
   "baseUrl": "https://raw.githubusercontent.com/bettie9/LeagueSkins/0abe35b4118b09f59b4d4c5d71e0df76d174e3b2/",
   "sourceRepo": "bettie9/LeagueSkins",
   "sourceBranch": "main",
   "patch": "16.23",
   "pbePatch": "16.24",
-  "ddragonVersion": "16.23.1",
+  "ddragonVersion": "16.24.1",
   "stats": {
     "skins": {
       "total": 9831,

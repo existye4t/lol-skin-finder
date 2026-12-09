@@ -1,7 +1,7 @@
 {
-  "version": "16.23.1",
+  "version": "16.24.1",
   "patch": "16.23",
-  "updatedAt": "2026-11-24T11:29:44.252Z",
+  "updatedAt": "2026-12-09T11:36:39.212Z",
   "count": 566,
   "skins": [
     {
@@ -16721,7 +16721,7 @@
       "championEn": "Jax",
       "championId": "Jax",
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jax_42.jpg",
-      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_centered_42.skins_jax_skin42.jpg",
+      "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/jax/skins/skin42/images/jax_splash_centered_42.jpg",
       "collection": "rainbow",
       "cycleCount": 2,
       "states": [
