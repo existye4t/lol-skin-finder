@@ -1384,13 +1384,19 @@ function getModalImageUrl(skin) {
 }
 
 // <img> için sıralı Riot CDN denemesi yapan ortak onerror zinciri.
-function attachImageFallbackChain(imageEl, skin, onFinalFailure) {
+function attachImageFallbackChain(imageEl, skin, optionsOrCallback) {
   if (!imageEl) {
     return;
   }
 
-  const sources = getSkinImageSources(skin);
-  let sourceIndex = Math.max(0, sources.indexOf(imageEl.src));
+  const options = typeof optionsOrCallback === 'function'
+    ? { onFinalFailure: optionsOrCallback }
+    : (optionsOrCallback || {});
+  const sources = Array.isArray(options.sources)
+    ? options.sources
+    : getSkinImageSources(skin);
+  const { onFinalFailure } = options;
+  let sourceIndex = sources.indexOf(imageEl.src);
 
   imageEl.onerror = () => {
     sourceIndex += 1;
@@ -4137,8 +4143,9 @@ function openModal(group, sourceEl, skipAnimation, keepShareFeedback = false) {
 
   // Attach fallback chain to both images
   if (modalImageBlur || modalImageSharp) {
-    attachImageFallbackChain(modalImageBlur, skin);
-    attachImageFallbackChain(modalImageSharp, skin);
+    const modalSources = getModalImageSources(skin);
+    attachImageFallbackChain(modalImageBlur, skin, { sources: modalSources });
+    attachImageFallbackChain(modalImageSharp, skin, { sources: modalSources });
   }
 
   /* ---------------------------------------

@@ -371,3 +371,16 @@ test('a failed collection shows retry, then supports empty searches and recovery
   await page.locator('#search').fill('');
   await expect(cards.first()).toBeVisible();
 });
+
+test('skin modal falls back from a failed splash image to the loading screen artwork', async ({ page }) => {
+  await page.route('https://ddragon.leagueoflegends.com/cdn/img/champion/splash/**', route => route.fulfill({ status: 404 }));
+  await page.route('https://ddragon.leagueoflegends.com/cdn/img/champion/loading/**', route => route.fulfill({
+    status: 200,
+    contentType: 'image/svg+xml',
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"></svg>'
+  }));
+  await page.goto(`${site}?collection=skins&skin=99007`, { waitUntil: 'domcontentloaded' });
+  await expect(page.locator('#skin-modal')).toHaveJSProperty('open', true);
+  await expect(page.locator('#modal-image-sharp')).toHaveAttribute('src', /\/champion\/loading\/Lux_7\.jpg$/);
+  await expect(page.locator('#modal-image-blur')).toHaveAttribute('src', /\/champion\/loading\/Lux_7\.jpg$/);
+});
