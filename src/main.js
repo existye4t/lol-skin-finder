@@ -4955,6 +4955,8 @@ const bugReportPreviewImg = document.querySelector('#bug-report-preview-img');
 const bugReportRemoveImage = document.querySelector('#bug-report-remove-image');
 const bugReportVideoLink = document.querySelector('#bug-report-video-link');
 let bugReportSelectedFile = null;
+let bugReportCatalog = new Map();
+let bugReportCollection;
 
 const suggestionButton = document.querySelector('#suggestion-button');
 const suggestionModal = document.querySelector('#suggestion-modal');
@@ -5076,19 +5078,23 @@ bugReportRemoveImage?.addEventListener('click', (e) => {
 });
 
 function populateBugReportSkins() {
-  if (!bugReportSkin || bugReportSkin.options.length > 1) return;
+  if (!bugReportSkin) return;
 
-  const options = skins
+  const reportable = skins
     .filter((skin) => !skin.parentSkinId)
-    .sort((a, b) => getLocalizedSkinName(a).localeCompare(getLocalizedSkinName(b), LOCALE_MAP[currentLang]))
-    .map((skin) => {
-      const option = document.createElement('option');
-      option.value = skin.id;
-      option.textContent = `${getLocalizedSkinName(skin)} — ${getLocalizedChampionName(skin)}`;
-      return option;
-    });
+    .sort((a, b) => getLocalizedSkinName(a).localeCompare(getLocalizedSkinName(b), LOCALE_MAP[currentLang]));
+  bugReportCatalog = new Map(reportable.map(skin => [String(skin.id), skin]));
+  const selected = bugReportCollection === activeCollection ? bugReportSkin.value : '';
+  bugReportCollection = activeCollection;
+  const options = reportable.map((skin) => {
+    const option = document.createElement('option');
+    option.value = skin.id;
+    option.textContent = `${getLocalizedSkinName(skin)} — ${getLocalizedChampionName(skin)}`;
+    return option;
+  });
 
-  bugReportSkin.append(...options);
+  bugReportSkin.replaceChildren(bugReportSkin.options[0], ...options);
+  if (bugReportCatalog.has(selected)) bugReportSkin.value = selected;
 }
 
 function formatUpdateDate(value) {
@@ -5395,7 +5401,7 @@ bugReportForm?.addEventListener('submit', async (event) => {
   const title = String(bugReportForm.querySelector('#bug-report-title')?.value || '').trim();
   const description = String(bugReportForm.querySelector('#bug-report-description')?.value || '').trim();
   const videoLink = String(bugReportVideoLink?.value || '').trim();
-  const selectedSkin = skins.find((skin) => String(skin.id) === String(bugReportSkin?.value || ''));
+  const selectedSkin = bugReportCatalog.get(bugReportSkin?.value);
 
   bugReportStatus.style.color = '';
 
