@@ -171,6 +171,27 @@ test('rejects partial Git trees and never treats timeout or rate limits as remov
   await assert.rejects(fetchWithRetry(url, {
     request: async () => new Response(null, { status: 404 })
   }), /HTTP 404/);
+
+  const serverWaits = [];
+  let serverCalls = 0;
+  const resetFarFuture = String(Math.floor(Date.now() / 1000) + 1800);
+  const serverResponse = await fetchWithRetry(url, {
+    request: async () => {
+      if (++serverCalls === 1) {
+        return new Response(null, {
+          status: 502,
+          headers: {
+            'x-ratelimit-remaining': '4999',
+            'x-ratelimit-reset': resetFarFuture
+          }
+        });
+      }
+      return new Response('recovered');
+    },
+    wait: async delay => serverWaits.push(delay)
+  });
+  assert.equal(await serverResponse.text(), 'recovered');
+  assert.deepEqual(serverWaits, [500]);
 });
 
 test('failed JSON lookups can be retried without discarding successful results', async t => {

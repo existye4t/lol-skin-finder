@@ -30,7 +30,10 @@ export async function fetchWithRetry(url, { method = 'GET', github = false, requ
       response.headers.get('x-ratelimit-remaining') === '0' || response.headers.has('retry-after')
     );
     const retryAfter = response.headers.get('retry-after');
-    const reset = Number(response.headers.get('x-ratelimit-reset')) * 1000 - Date.now();
+    const resetHeader = response.headers.get('x-ratelimit-reset');
+    const reset = rateLimited && response.headers.get('x-ratelimit-remaining') === '0' && resetHeader !== null
+      ? Number(resetHeader) * 1000 - Date.now()
+      : 0;
     const retryDelay = retryAfter === null ? reset : /^\d+$/.test(retryAfter)
       ? Number(retryAfter) * 1000 : Date.parse(retryAfter) - Date.now();
     const delay = Math.max(500 * 2 ** attempt, Number.isFinite(retryDelay) ? retryDelay : 0);
