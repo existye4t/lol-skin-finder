@@ -3,6 +3,8 @@ name: GitHub Pages'e yayınla
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   workflow_call:
     inputs:
@@ -14,16 +16,16 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.pages.outputs.enabled }}
     steps:
       - name: Kaynak kodu al
         uses: actions/checkout@v7
@@ -61,13 +63,32 @@ jobs:
           bytes=$(du -sb dist | cut -f 1)
           echo "Pages output: $bytes bytes"
           test "$bytes" -lt 1000000000
+      - name: GitHub Pages durumunu kontrol et
+        if: github.event_name != 'pull_request'
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)
+          case "$enabled" in
+            true|false) echo "enabled=$enabled" >> "$GITHUB_OUTPUT" ;;
+            *) echo "GitHub did not report the repository's Pages status." >&2; exit 1 ;;
+          esac
+          if [ "$enabled" = false ]; then
+            echo "GitHub Pages kapalı. Derleme doğrulandı, dağıtım atlandı."
+          fi
       - name: GitHub Pages paketi oluştur
+        if: steps.pages.outputs.enabled == 'true'
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
