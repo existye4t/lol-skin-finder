@@ -2,7 +2,7 @@
   "version": "16.24.1",
   "patch": "16.24",
   "pbePatch": "16.24",
-  "updatedAt": "2026-12-12T09:42:46.077Z",
+  "updatedAt": "2026-12-15T21:52:34.691Z",
   "skins": [
     {
       "id": "876045",
@@ -26061,20 +26061,6 @@
       "image": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Sona_77.jpg",
       "imageFallback": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/sona/skins/skin77/images/sona_splash_centered_77.skins_sona_skin77.jpg",
       "forms": [
-        {
-          "id": "37077_f1",
-          "name": "DJ Sona Ultimate Remix (Pink)",
-          "nameEn": "DJ Sona Ultimate Remix (Pink)",
-          "isPbe": true,
-          "downloadUnavailable": true
-        },
-        {
-          "id": "37077_f2",
-          "name": "DJ Sona Ultimate Remix (Yellow)",
-          "nameEn": "DJ Sona Ultimate Remix (Yellow)",
-          "isPbe": true,
-          "downloadUnavailable": true
-        },
         {
           "id": "37986",
           "name": "Yellow",

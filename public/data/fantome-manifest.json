@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:58:11.123Z",
+  "generatedAt": "2026-12-15T21:52:31.477Z",
   "sourceRevision": "eaf9b2deee26c1d6329374287c158232b6273086",
   "baseUrl": "https://raw.githubusercontent.com/bettie9/LeagueSkins/eaf9b2deee26c1d6329374287c158232b6273086/",
   "sourceRepo": "bettie9/LeagueSkins",
@@ -16,9 +16,9 @@
       "ambiguous": 0
     },
     "pbe": {
-      "total": 2,
+      "total": 0,
       "enabled": 0,
-      "missing": 2,
+      "missing": 0,
       "ambiguous": 0
     },
     "rainbow": {
@@ -24846,28 +24846,6 @@
       "enabled": true,
       "blobSha": "1c2aea6c2cbb3288f5a1f0ec19101f040faec59d",
       "bytes": 69895
-    },
-    "pbe:37077_f1": {
-      "c": "pbe",
-      "id": "37077_f1",
-      "champ": "Sona",
-      "name": "DJ Sona Ultimate Remix (Pink)",
-      "type": "form",
-      "pId": 37077,
-      "path": null,
-      "status": "missing",
-      "enabled": false
-    },
-    "pbe:37077_f2": {
-      "c": "pbe",
-      "id": "37077_f2",
-      "champ": "Sona",
-      "name": "DJ Sona Ultimate Remix (Yellow)",
-      "type": "form",
-      "pId": 37077,
-      "path": null,
-      "status": "missing",
-      "enabled": false
     },
     "rainbow:101005": {
       "c": "rainbow",

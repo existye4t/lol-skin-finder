@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { test } from 'node:test';
 import { publishedSkinDownload } from '../bot/src/skin-downloads.js';
 import { verifyPackageBytes, verifyRainbowIdentity } from '../scripts/fantome-package.mjs';
-import { indexedDownloads, verifyPbeIndexCoverage } from '../scripts/prepare-fantome.mjs';
+import { indexedDownloads, isPromotedPbeEntry, verifyPbeIndexCoverage } from '../scripts/prepare-fantome.mjs';
 import { reconcileDownloads } from '../scripts/reconcile-downloads.mjs';
 import { fetchJson, fetchWithRetry, readSourceDirectories, requireTree } from '../scripts/sync-source.mjs';
 import { getChromaVisuals } from '../scripts/update-skins.mjs';
@@ -257,4 +257,13 @@ test('Rainbow package identity comes from the embedded champion and skin number'
   verifyRainbowIdentity(bytes, first);
   assert.throws(() => verifyRainbowIdentity(bytes, second), /identity mismatch/);
   assert.throws(() => verifyRainbowIdentity(bytes, { ...first, champ: 'Ashe' }), /identity mismatch/);
+});
+
+test('promoted PBE form packages retire once their parent has live forms', () => {
+  const liveIds = new Set([37077]);
+  const liveFormParents = new Set([37077]);
+  assert.equal(isPromotedPbeEntry({ c: 'pbe', id: '37077_f1', type: 'form', pId: 37077 }, liveIds, liveFormParents), true);
+  assert.equal(isPromotedPbeEntry({ c: 'pbe', id: '37077_f1', type: 'form', pId: 37077 }, liveIds, new Set()), false);
+  assert.equal(isPromotedPbeEntry({ c: 'pbe', id: 37077, type: 'base' }, liveIds, new Set()), true);
+  assert.equal(isPromotedPbeEntry({ c: 'skins', id: '37077_f1', type: 'form', pId: 37077 }, liveIds, liveFormParents), false);
 });

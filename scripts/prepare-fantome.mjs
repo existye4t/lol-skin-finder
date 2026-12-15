@@ -161,6 +161,12 @@ async function verifyConflictingIndexes(entries, oldEntries, snapshot, ambiguiti
   return conflicts.length;
 }
 
+export function isPromotedPbeEntry(entry, liveIds, liveFormParents) {
+  if (entry?.c !== 'pbe') return false;
+  return liveIds.has(Number(entry.id)) ||
+    (entry.type === 'form' && liveFormParents.has(Number(entry.pId)));
+}
+
 export async function prepareFantome({ snapshot, writeReport = false, currentDate = new Date() } = {}) {
   snapshot ??= await sourceSnapshot();
   const ddragonVersion = await latestDataDragonVersion();
@@ -189,12 +195,17 @@ export async function prepareFantome({ snapshot, writeReport = false, currentDat
     }
   }
 
+  const liveFormParents = new Set(
+    Object.values(entries)
+      .filter(entry => entry.c === 'skins' && entry.type === 'form' && entry.pId !== undefined)
+      .map(entry => Number(entry.pId))
+  );
   const promoted = [];
   const removed = Object.entries(entries).filter(([key, entry]) =>
     oldEntries[key]?.enabled && !entry.enabled).map(([key]) => key);
   for (const [key, old] of Object.entries(oldEntries)) {
     if (entries[key] || old.legacy || old.status === 'pending') continue;
-    if (old.c === 'pbe' && liveIds.has(Number(old.id))) {
+    if (isPromotedPbeEntry(old, liveIds, liveFormParents)) {
       promoted.push(String(old.id));
       continue;
     }
