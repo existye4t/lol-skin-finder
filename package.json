@@ -24,6 +24,6 @@
   },
   "dependencies": {
     "@paper-design/shaders": "^0.0.80",
-    "client-zip": "2.5.1"
+    "client-zip": "2.6.0"
   }
 }
